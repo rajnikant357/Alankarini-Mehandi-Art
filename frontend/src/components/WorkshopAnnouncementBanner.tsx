@@ -21,15 +21,15 @@ export function WorkshopAnnouncementBanner({
 
   // Tailored urgency messages for different positions
   const urgencyMessages = {
-    1: '⚡ Limited Seats Left! • Intensive Studio & Live Online Masterclass',
-    2: '🔥 Only 5 Seats Left! • Master Intricate Bridal Figures & Arabic Techniques',
-    3: '⏳ Next Batch Starting Soon! • 100% Practical Mentorship & Henna Kit Included'
+    1: '⚡ Limited Seats Left! • 15 Days Masterclass Fee: ₹3,000 • Studio & Live Online',
+    2: '🔥 Master Intricate Bridal Figures & Arabic Techniques • Special Fee: ₹3,000',
+    3: '⏳ 15-Day Hands-on Masterclass • Fee: ₹3,000 • Henna Kit & Certificate Included'
   };
 
   const currentUrgency = urgencyMessages[variant] || urgencyMessages[1];
 
   const whatsappMessage = encodeURIComponent(
-    'Hello Sandhya, I saw the 15-Day Advance Mehandi Workshop announcement on your website. Please share seat availability, fees, and syllabus details.'
+    'Hello Sandhya, I saw the 15-Day Advance Mehandi Workshop announcement on your website. I want to Join at the fee of ₹3,000. Please share seat availability and batch details.'
   );
 
   const handleViewDetails = () => {
@@ -71,7 +71,7 @@ export function WorkshopAnnouncementBanner({
               title="Join Now via WhatsApp"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping shrink-0"></span>
-              <span>Join Now</span>
+              <span>Join @ ₹3,000</span>
             </a>
           </div>
         </div>
@@ -138,7 +138,7 @@ export function WorkshopAnnouncementBanner({
               title="Join Now via WhatsApp"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping shrink-0"></span>
-              <span>Join Now</span>
+              <span>Join @ ₹3,000</span>
             </a>
 
             {/* View Details Link (hidden on classes page) */}

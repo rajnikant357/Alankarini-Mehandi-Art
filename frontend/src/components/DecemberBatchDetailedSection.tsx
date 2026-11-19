@@ -25,7 +25,7 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
   const cleanWhatsapp = profile.whatsapp.replace(/[^0-9+]/g, '');
 
   const whatsappMessage = encodeURIComponent(
-    'Hello Sandhya, I saw the December Batch Basic to Bridal Mehndi Course (40 Days) on your Classes page. I want to Book My Seat at the offer fee of ₹3,500 (Regular ₹6,000). Please confirm seat availability and enrollment steps.'
+    'Hello Sandhya, I saw the December Batch Basic to Bridal Mehndi Course (40 Days) on your Classes page. I want to Book My Seat at the offer fee of ₹4,500 (Regular ₹8,000). Please confirm seat availability and enrollment steps.'
   );
 
   const whatYouWillLearn = [
@@ -135,13 +135,13 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
                   </span>
                   <div className="flex items-baseline gap-3 mt-1">
                     <span className="text-3xl sm:text-4xl font-price font-extrabold text-white tracking-tight">
-                      ₹3,500
+                      ₹4,500
                     </span>
                     <span className="text-sm sm:text-base text-gray-400 line-through font-price font-medium">
-                      ₹6,000
+                      ₹8,000
                     </span>
                     <span className="bg-emerald-600 text-white text-xs font-price font-bold uppercase px-2.5 py-0.5 rounded-full border border-emerald-400">
-                      Save ₹2,500 (42% OFF)
+                      Save ₹3,500 (44% OFF)
                     </span>
                   </div>
                   <p className="text-xs text-[#efe1b4] font-sans mt-1.5">
@@ -184,7 +184,7 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
               >
                 <span className="w-2 h-2 rounded-full bg-white animate-ping"></span>
                 <WhatsAppIcon size={18} />
-                <span>Book Your Seat Now (<span className="font-price font-extrabold">₹3,500</span>)</span>
+                <span>Book Your Seat Now (<span className="font-price font-extrabold">₹4,500</span>)</span>
               </a>
 
               <a

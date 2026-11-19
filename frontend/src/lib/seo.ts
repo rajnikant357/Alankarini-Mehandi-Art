@@ -162,6 +162,87 @@ export const COURSES_SCHEMA = [
   {
     '@context': 'https://schema.org',
     '@type': 'Course',
+    name: '15-Day Advance Mehandi Workshop (Intensive Masterclass in Varanasi)',
+    description: 'Fast-track 15-day hands-on advance mehndi masterclass covering royal bridal figures, realistic dulha-dulhan portrait sketches, 3D shading, ceremonial scenes, and certificate credentials. Special fee: ₹3,000.',
+    provider: {
+      '@type': 'Organization',
+      name: 'Alankarini Mehandi Art',
+      url: `${SITE_ORIGIN}/`,
+      telephone: '+919336814631',
+    },
+    offers: [
+      {
+        '@type': 'Offer',
+        name: '15-Day Advance Workshop Masterclass',
+        price: '3000',
+        priceCurrency: 'INR',
+        category: 'Advance Mehandi Workshop',
+      },
+    ],
+    hasCourseInstance: {
+      '@type': 'CourseInstance',
+      courseMode: 'Blended',
+      location: 'Durgakund, Varanasi, Uttar Pradesh 221005',
+      courseWorkload: 'P15D',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: 'Basic to Bridal Mehndi Course (40-Day Professional Program)',
+    description: 'Comprehensive 40-day basic to bridal mehndi course covering foundational strokes, florals, mandalas, jaali, full hand and feet bridal layouts, mixology, starter kit, and official certificate. Special fee: ₹4,500 (Regular ₹8,000).',
+    provider: {
+      '@type': 'Organization',
+      name: 'Alankarini Mehandi Art',
+      url: `${SITE_ORIGIN}/`,
+      telephone: '+919336814631',
+    },
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Basic to Bridal Mehndi Course',
+        price: '4500',
+        priceCurrency: 'INR',
+        category: 'Professional Bridal Mehndi Course',
+      },
+    ],
+    hasCourseInstance: {
+      '@type': 'CourseInstance',
+      courseMode: 'Blended',
+      location: 'Durgakund, Varanasi, Uttar Pradesh 221005',
+      courseWorkload: 'P40D',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: 'Basic to Advance Mehndi Course (45-Day All-In-One Masterclass Program)',
+    description: 'Ultimate 45-day all-in-one comprehensive course combining complete basic foundation and royal bridal layouts with all advance portrait figures (dulha-dulhan, baraat, doli, varmala, sindoor daan), 3D shading, mixology, starter kit, and master certificate. Special fee: ₹5,500 (Regular ₹10,000).',
+    provider: {
+      '@type': 'Organization',
+      name: 'Alankarini Mehandi Art',
+      url: `${SITE_ORIGIN}/`,
+      telephone: '+919336814631',
+    },
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Basic to Advance Mehndi Course',
+        price: '5500',
+        priceCurrency: 'INR',
+        category: 'Flagship Mehndi Master Course',
+      },
+    ],
+    hasCourseInstance: {
+      '@type': 'CourseInstance',
+      courseMode: 'Blended',
+      location: 'Durgakund, Varanasi, Uttar Pradesh 221005',
+      courseWorkload: 'P45D',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
     name: 'Online Mehendi Classes (35-Day Certified Beginner to Advanced Course)',
     description: 'Comprehensive 35-day online mehandi class training covering basic mehandi, bridal mehendi classes, Arabic mehendi classes, advanced mehandi, henna course mixology & organic mehendi cones, and Instagram growth. ₹2,000 (Classes only) or ₹2,500 (With Mehndi Starter Kit & Completion Certificate).',
     provider: {

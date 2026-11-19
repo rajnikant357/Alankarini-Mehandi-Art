@@ -14,7 +14,7 @@ export function WorkshopPopupModal({ isOpen, onClose, profile }: WorkshopPopupMo
   const cleanWhatsapp = profile.whatsapp.replace(/[^0-9+]/g, '');
 
   const whatsappMessage = encodeURIComponent(
-    'Hello Sandhya, I saw the 15-Day Advance Mehandi Workshop popup on your website. I want to Join Now! Please share seat availability, fees, and batch details.'
+    'Hello Sandhya, I saw the 15-Day Advance Mehandi Workshop popup on your website. I want to Join Now at the fee of ₹3,000! Please share seat availability and batch details.'
   );
 
   // Close on Escape key press
@@ -85,8 +85,8 @@ export function WorkshopPopupModal({ isOpen, onClose, profile }: WorkshopPopupMo
             <h4 className="font-serif font-bold text-xs sm:text-sm text-[#5d0e0e] leading-tight">
               15-Day Advance Mehandi Workshop
             </h4>
-            <p className="text-[10px] sm:text-[11px] text-gray-700 font-sans font-medium mt-0.5">
-              ⚡ Studio &amp; Online Batches • Hands-on Certificate Training
+            <p className="text-[10px] sm:text-[11px] text-gray-750 font-sans font-medium mt-0.5">
+              ⚡ Studio &amp; Online Batches • Fee: <span className="font-price font-bold text-[#5d0e0e]">₹3,000</span> • Certificate Included
             </p>
           </div>
 
@@ -105,7 +105,7 @@ export function WorkshopPopupModal({ isOpen, onClose, profile }: WorkshopPopupMo
               className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-xl bg-[#0d695e] hover:bg-[#075e54] text-white text-xs font-bold uppercase tracking-wider transition-all duration-200 shadow-md hover:shadow-xl active:scale-95 cursor-pointer border border-[#25D366]/40"
             >
               <WhatsAppIcon size={14} />
-              <span>Join Now</span>
+              <span>Join Now (<span className="font-price font-extrabold">₹3,000</span>)</span>
             </a>
 
             {/* Quick Call Button */}

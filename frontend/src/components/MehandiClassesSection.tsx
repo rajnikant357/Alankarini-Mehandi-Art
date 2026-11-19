@@ -14,11 +14,13 @@ import {
   Package,
   Palette,
   Check,
-  Star
+  Star,
+  Crown
 } from 'lucide-react';
 import { ProfileInfo } from '../types';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { DecemberBatchDetailedSection } from './DecemberBatchDetailedSection';
+import { BasicToAdvanceDetailedSection } from './BasicToAdvanceDetailedSection';
 
 interface MehandiClassesSectionProps {
   profile: ProfileInfo;
@@ -386,6 +388,26 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
             Take your henna artistry to the highest professional level! This fast-track <strong>15-Day Advance Mehandi Workshop</strong> gives you rigorous, hands-on master training in royal bridal figures, realistic portrait shading, modern Arabic compositions, natural cone mixology, and commercial client marketing.
           </p>
 
+          {/* Workshop Fee Callout */}
+          <div className="mt-5 w-full bg-white/10 border-2 border-[#c5a059]/50 rounded-2xl p-4 sm:p-5 backdrop-blur-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-lg">
+            <div>
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#c5a059] block">
+                ⭐ Workshop Masterclass Fee
+              </span>
+              <div className="flex items-baseline gap-2.5 mt-0.5">
+                <span className="text-3xl sm:text-4xl font-price font-extrabold text-white tracking-tight">
+                  ₹3,000
+                </span>
+                <span className="text-xs sm:text-sm text-[#efe1b4] font-sans font-medium">
+                  • 15 Days Intensive Hands-on Training &amp; Certificate
+                </span>
+              </div>
+            </div>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-600/90 text-white text-[11px] font-bold uppercase tracking-wider border border-white/30 shrink-0">
+              Limited Seats Batch
+            </span>
+          </div>
+
           {/* Highlights Grid */}
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 w-full">
             <div className="flex items-start gap-2.5 p-3 rounded-xl bg-white/10 border border-[#c5a059]/30">
@@ -425,14 +447,14 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
           <div className="mt-8 pt-6 border-t border-[#c5a059]/30 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full">
             {/* FLASHY BUTTON */}
             <a
-              href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent('Hello Sandhya, I saw the 15-Day Advance Mehandi Workshop on the Classes page. I want to Join Now! Please share seat availability, batch timings, and fee details.')}`}
+              href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent('Hello Sandhya, I saw the 15-Day Advance Mehandi Workshop on the Classes page. I want to Join Now at the fee of ₹3,000! Please share seat availability, batch timings, and registration steps.')}`}
               target="_blank"
               rel="noopener noreferrer"
               className="animate-badge-blink relative inline-flex items-center justify-center gap-2.5 px-7 sm:px-9 py-4 rounded-2xl bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 hover:from-red-500 hover:to-amber-400 text-white font-sans text-sm sm:text-base font-black uppercase tracking-wider shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95 border-2 border-white/80 cursor-pointer overflow-hidden ring-4 ring-red-500/30 text-center"
             >
               <span className="w-2.5 h-2.5 rounded-full bg-white animate-ping shrink-0"></span>
               <WhatsAppIcon size={20} />
-              <span>Join 15-Day Workshop Now</span>
+              <span>Join 15-Day Workshop Now (<span className="font-price font-extrabold">₹3,000</span>)</span>
               <Sparkles size={18} className="text-amber-200" />
             </a>
 
@@ -448,6 +470,227 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
           </div>
 
         </div>
+      </div>
+    </div>
+  );
+
+  {/* ========================================================================= */}
+  {/* PREMIER ACADEMY COURSES OVERVIEW: 15-DAY WORKSHOP, BASIC TO BRIDAL, BASIC TO ADVANCE */}
+  {/* ========================================================================= */}
+  const renderPremierCoursesOverview = () => (
+    <div className="mb-16">
+      <div className="text-center max-w-3xl mx-auto mb-8">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#efe1b4]/50 text-[#5d0e0e] text-xs font-bold tracking-widest uppercase mb-2 border border-[#c5a059]/30 font-sans">
+          <Sparkles size={14} className="text-[#c5a059]" />
+          <span>Alankarini Academy Programs • Compare &amp; Choose</span>
+        </div>
+        <h3 className="text-2xl sm:text-3xl font-serif font-black text-[#5d0e0e]">
+          Featured Master Courses &amp; Workshops
+        </h3>
+        <p className="text-gray-600 text-xs sm:text-sm font-sans mt-2 max-w-xl mx-auto">
+          Choose the right training path for your goals — from fast-track portrait masterclasses to complete foundational &amp; bridal career master programs.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+        
+        {/* Course 1: 15-Day Advance Workshop */}
+        <div className="bg-gradient-to-br from-[#fdfbf7] to-white rounded-3xl p-6 sm:p-7 border-2 border-[#c5a059]/40 shadow-md hover:shadow-xl transition-all flex flex-col justify-between relative overflow-hidden">
+          <div>
+            <div className="flex items-center justify-between gap-2 mb-3">
+              <span className="text-[10px] font-bold uppercase tracking-wider bg-rose-100 text-rose-800 px-2.5 py-1 rounded-full font-sans">
+                Fast-Track Masterclass
+              </span>
+              <span className="inline-flex items-center gap-1 text-xs font-bold text-gray-600 font-sans">
+                <Clock size={13} className="text-[#c5a059]" />
+                <span>15 Days</span>
+              </span>
+            </div>
+
+            <h4 className="font-serif font-bold text-xl sm:text-2xl text-[#5d0e0e] mb-1">
+              15-Day Advance Workshop
+            </h4>
+            <p className="text-xs text-gray-600 font-sans mb-4 min-h-[36px] leading-relaxed">
+              Intensive training in royal bridal figures, realistic face portraits, 3D shading &amp; ceremonial scenes.
+            </p>
+
+            <div className="flex items-baseline gap-2 mb-4 pb-3 border-b border-gray-100">
+              <span className="text-3xl font-price font-extrabold text-[#5d0e0e] tracking-tight">
+                ₹3,000
+              </span>
+              <span className="text-[10px] font-bold text-amber-800 bg-amber-50 px-2 py-0.5 rounded font-sans">
+                Intensive Workshop
+              </span>
+            </div>
+
+            <ul className="space-y-2 mb-6 text-xs text-gray-700 font-sans">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>Realistic Dulha-Dulhan face portrait sketches</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>Baraat, Doli, Varmala &amp; Sindoor Daan scenes</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>3D realistic depth shading &amp; negative carving</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>Official Master Workshop Certificate</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="pt-3 border-t border-gray-100 space-y-2">
+            <a
+              href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent('Hello Sandhya, I want to enroll in the 15-Day Advance Mehandi Workshop (₹3,000). Please share seat availability and batch timings.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#5d0e0e] hover:bg-[#801414] text-[#faf3df] text-xs font-bold uppercase tracking-wider transition-colors shadow-md"
+            >
+              <WhatsAppIcon size={14} />
+              <span>Join Workshop @ <span className="font-price font-extrabold">₹3,000</span></span>
+            </a>
+          </div>
+        </div>
+
+        {/* Course 2: 40-Day Basic to Bridal Course */}
+        <div className="bg-gradient-to-br from-[#fdfbf7] to-white rounded-3xl p-6 sm:p-7 border-2 border-[#c5a059]/40 shadow-md hover:shadow-xl transition-all flex flex-col justify-between relative overflow-hidden">
+          <div>
+            <div className="flex items-center justify-between gap-2 mb-3">
+              <span className="text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full font-sans">
+                Professional Program
+              </span>
+              <span className="inline-flex items-center gap-1 text-xs font-bold text-gray-600 font-sans">
+                <Clock size={13} className="text-[#c5a059]" />
+                <span>40 Days</span>
+              </span>
+            </div>
+
+            <h4 className="font-serif font-bold text-xl sm:text-2xl text-[#5d0e0e] mb-1">
+              Basic to Bridal Course
+            </h4>
+            <p className="text-xs text-gray-600 font-sans mb-4 min-h-[36px] leading-relaxed">
+              Complete beginner foundation to royal hand-to-elbow bridal layouts, mixology, kit &amp; certificate.
+            </p>
+
+            <div className="flex items-baseline gap-2 mb-4 pb-3 border-b border-gray-100">
+              <span className="text-3xl font-price font-extrabold text-[#5d0e0e] tracking-tight">
+                ₹4,500
+              </span>
+              <span className="text-xs text-gray-400 line-through font-price font-medium">
+                ₹8,000
+              </span>
+              <span className="text-[10px] font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded font-sans">
+                Save ₹3,500
+              </span>
+            </div>
+
+            <ul className="space-y-2 mb-6 text-xs text-gray-700 font-sans">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>Basic strokes, florals, mandalas, jaali &amp; peacocks</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>Full hand-to-elbow bridal &amp; feet compositions</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>100% natural Rajasthani henna paste mixology</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
+                <span>Take-Home Mehndi Starter Kit &amp; Certificate</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="pt-3 border-t border-gray-100 space-y-2">
+            <a
+              href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent('Hello Sandhya, I saw the Basic to Bridal Mehndi Course (40 Days) on your Classes page. I want to Book My Seat at ₹4,500 (Regular ₹8,000). Please reserve my seat.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#5d0e0e] hover:bg-[#801414] text-[#faf3df] text-xs font-bold uppercase tracking-wider transition-colors shadow-md"
+            >
+              <WhatsAppIcon size={14} />
+              <span>Enroll @ <span className="font-price font-extrabold">₹4,500</span></span>
+            </a>
+          </div>
+        </div>
+
+        {/* Course 3: 45-Day Basic to Advance Mehndi Course (⭐ Flagship / Best Value) */}
+        <div className="bg-gradient-to-br from-[#2a0407] via-[#4d0c10] to-[#2a0407] text-[#faf3df] rounded-3xl p-6 sm:p-7 border-2 border-[#c5a059] shadow-xl hover:shadow-2xl transition-all flex flex-col justify-between relative overflow-hidden ring-2 ring-[#c5a059]/40">
+          <div className="absolute -top-3.5 right-4 bg-gradient-to-r from-amber-500 to-[#c5a059] text-[#2a0407] text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-full shadow-md flex items-center gap-1.5 z-10 border border-white/60">
+            <Star size={11} className="fill-[#2a0407] text-[#2a0407]" />
+            <span>⭐ Best Value • Flagship</span>
+          </div>
+
+          <div>
+            <div className="flex items-center justify-between gap-2 mb-3 mt-1">
+              <span className="text-[10px] font-bold uppercase tracking-wider bg-[#c5a059]/30 text-[#efe1b4] px-2.5 py-1 rounded-full font-sans border border-[#c5a059]/40">
+                All-In-One Program
+              </span>
+              <span className="inline-flex items-center gap-1 text-xs font-bold text-amber-200 font-sans">
+                <Clock size={13} className="text-[#c5a059]" />
+                <span>45 Days</span>
+              </span>
+            </div>
+
+            <h4 className="font-serif font-black text-xl sm:text-2xl text-white mb-1">
+              Basic to Advance Course
+            </h4>
+            <p className="text-xs text-[#efe1b4] font-sans mb-4 min-h-[36px] leading-relaxed">
+              Combines full Basic to Bridal foundation + Advance Workshop portraits, 3D shading &amp; business mastery.
+            </p>
+
+            <div className="flex items-baseline gap-2 mb-4 pb-3 border-b border-white/15">
+              <span className="text-3xl font-price font-extrabold text-white tracking-tight">
+                ₹5,500
+              </span>
+              <span className="text-xs text-gray-400 line-through font-price font-medium">
+                ₹10,000
+              </span>
+              <span className="text-[10px] font-bold text-white bg-emerald-600 px-2 py-0.5 rounded font-sans border border-emerald-400">
+                Save ₹4,500 (45% OFF)
+              </span>
+            </div>
+
+            <ul className="space-y-2 mb-6 text-xs text-[#efe1b4] font-sans">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#c5a059] shrink-0 mt-0.5" />
+                <span><strong>Foundation to Bridal:</strong> Full strokes, checks &amp; bridal layouts</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#c5a059] shrink-0 mt-0.5" />
+                <span><strong>Advance Figures:</strong> Dulha-Dulhan faces, Baraat, Doli &amp; Varmala</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#c5a059] shrink-0 mt-0.5" />
+                <span><strong>3D Depth &amp; Shading:</strong> Negative carving &amp; modern styling</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 size={14} className="text-[#c5a059] shrink-0 mt-0.5" />
+                <span><strong>Starter Kit + Certificate:</strong> Complete supplies &amp; credentials</span>
+              </li>
+            </ul>
+          </div>
+
+          <div className="pt-3 border-t border-white/15 space-y-2">
+            <a
+              href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent('Hello Sandhya, I saw the 45-Day Basic to Advance Mehndi Course on your Classes page. I want to Book My Seat at ₹5,500 (Regular ₹10,000). Please reserve my seat.')}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="animate-badge-blink w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 hover:from-red-500 hover:to-amber-400 text-white text-xs font-black uppercase tracking-wider transition-all shadow-xl active:scale-95 border border-white/80"
+            >
+              <WhatsAppIcon size={14} />
+              <span>Enroll Masterclass @ <span className="font-price font-extrabold">₹5,500</span></span>
+            </a>
+          </div>
+        </div>
+
       </div>
     </div>
   );
@@ -659,6 +902,9 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
             {/* 15-DAY ADVANCE MEHANDI WORKSHOP HERO */}
             {renderWorkshopHero()}
 
+            {/* PREMIER ACADEMY COURSES OVERVIEW: 15-DAY WORKSHOP, BASIC TO BRIDAL, BASIC TO ADVANCE */}
+            {renderPremierCoursesOverview()}
+
             {/* Transparent Pricing Packages Section */}
             <div className="mb-16">
               <div className="text-center max-w-2xl mx-auto mb-8">
@@ -798,6 +1044,9 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
                 )}
               </div>
             </div>
+
+            {/* 45-Day Basic to Advance Mehndi Course (All-in-One: Foundation + Royal Bridal + Advance Workshop Figures) */}
+            <BasicToAdvanceDetailedSection profile={profile} />
 
             {/* December 2026 Batch - Basic to Bridal Course (Fully Detailed Section under Course Fee Structure & Inclusions) */}
             <DecemberBatchDetailedSection profile={profile} />

@@ -12,7 +12,7 @@ export function DecemberBatchHomeSection({ profile, setView }: DecemberBatchHome
   const cleanWhatsapp = profile.whatsapp.replace(/[^0-9+]/g, '');
 
   const whatsappMessage = encodeURIComponent(
-    'Hello Sandhya, I saw the December Batch Basic to Bridal Mehndi Course (40 Days) announcement on your website. I want to register at the offer fee of ₹3,500 (Regular ₹6,000). Please reserve my seat.'
+    'Hello Sandhya, I saw the December Batch Basic to Bridal Mehndi Course (40 Days) announcement on your website. I want to register at the offer fee of ₹4,500 (Regular ₹8,000). Please reserve my seat.'
   );
 
   const handleViewDetails = () => {
@@ -90,13 +90,13 @@ export function DecemberBatchHomeSection({ profile, setView }: DecemberBatchHome
               <div className="mt-3 flex items-center justify-center sm:justify-start gap-2.5">
                 <span className="text-xs text-gray-300 uppercase tracking-wider font-semibold">Special Fee:</span>
                 <span className="text-2xl sm:text-3xl font-price font-extrabold text-[#faf3df] tracking-tight">
-                  ₹3,500
+                  ₹4,500
                 </span>
                 <span className="text-xs text-gray-400 line-through font-price font-medium">
-                  ₹6,000
+                  ₹8,000
                 </span>
                 <span className="bg-emerald-600/90 text-white text-[10px] font-price font-bold uppercase px-2 py-0.5 rounded-full border border-emerald-400/50">
-                  Save ₹2,500
+                  Save ₹3,500
                 </span>
               </div>
             </div>
@@ -112,7 +112,7 @@ export function DecemberBatchHomeSection({ profile, setView }: DecemberBatchHome
               className="animate-badge-blink inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-red-600 via-rose-600 to-amber-600 hover:from-red-500 hover:to-amber-500 text-white font-sans text-xs sm:text-sm font-black uppercase tracking-wider shadow-lg transition-all active:scale-95 border border-white/60 cursor-pointer"
             >
               <WhatsAppIcon size={16} />
-              <span>Register at <span className="font-price font-extrabold">₹3,500</span></span>
+              <span>Register at <span className="font-price font-extrabold">₹4,500</span></span>
             </a>
 
             {/* View Full Details Button */}

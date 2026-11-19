@@ -21,15 +21,15 @@ export function DecemberBatchAnnouncementBanner({
   const cleanWhatsapp = profile.whatsapp.replace(/[^0-9+]/g, '');
 
   const urgencyMessages = {
-    1: '🔥 Special Offer Fee: ₹3,500 (Reg. ₹6,000 • Save ₹2,500) • Starts 3rd Dec • 40 Days Program',
+    1: '🔥 Special Offer Fee: ₹4,500 (Reg. ₹8,000 • Save ₹3,500) • Starts 3rd Dec • 40 Days Program',
     2: '⚡ Limited to 20 Seats Only! • 40 Days Basic to Bridal • Complete Kit & Certificate Included',
-    3: '⏳ Seats Filling Fast for Dec 2026! • Live Model Practice & Mixology • Flat ₹2,500 OFF'
+    3: '⏳ Seats Filling Fast for Dec 2026! • Live Model Practice & Mixology • Flat ₹3,500 OFF'
   };
 
   const currentUrgency = urgencyMessages[variant] || urgencyMessages[1];
 
   const whatsappMessage = encodeURIComponent(
-    'Hello Sandhya, I saw the December Batch Basic to Bridal Mehndi Course (40 Days) announcement on your website. I want to register at the offer fee of ₹3,500 (Regular ₹6,000). Please reserve my seat.'
+    'Hello Sandhya, I saw the December Batch Basic to Bridal Mehndi Course (40 Days) announcement on your website. I want to register at the offer fee of ₹4,500 (Regular ₹8,000). Please reserve my seat.'
   );
 
   const handleViewDetails = () => {
@@ -67,7 +67,7 @@ export function DecemberBatchAnnouncementBanner({
               </h3>
             </div>
             <p className="text-[#efe1b4] text-[10px] sm:text-[11px] font-sans font-medium line-clamp-1 mt-0.5 leading-snug">
-              Starts 3rd Dec • Offer <span className="font-price font-bold text-white">₹3,500</span> <span className="line-through text-gray-400 font-price text-[9px]">₹6,000</span>
+              Starts 3rd Dec • Offer <span className="font-price font-bold text-white">₹4,500</span> <span className="line-through text-gray-400 font-price text-[9px]">₹8,000</span>
             </p>
           </div>
 
@@ -81,7 +81,7 @@ export function DecemberBatchAnnouncementBanner({
               title="Register Now via WhatsApp"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping shrink-0"></span>
-              <span>Register ₹3,500</span>
+              <span>Register ₹4,500</span>
             </a>
           </div>
         </div>
@@ -150,7 +150,7 @@ export function DecemberBatchAnnouncementBanner({
               title="Register Now via WhatsApp"
             >
               <WhatsAppIcon size={13} />
-              <span>Register @ <span className="font-price font-extrabold">₹3,500</span></span>
+              <span>Register @ <span className="font-price font-extrabold">₹4,500</span></span>
             </a>
 
             {/* View Details Link (hidden on classes page if desired) */}
@@ -223,7 +223,7 @@ export function DecemberBatchAnnouncementBanner({
             title="Register Now via WhatsApp"
           >
             <WhatsAppIcon size={14} />
-            <span>Register @ <span className="font-price font-extrabold">₹3,500</span></span>
+            <span>Register @ <span className="font-price font-extrabold">₹4,500</span></span>
           </a>
 
           {/* Quick Call Button */}
