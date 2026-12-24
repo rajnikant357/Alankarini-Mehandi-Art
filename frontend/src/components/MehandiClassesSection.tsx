@@ -890,7 +890,7 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
   );
 
   return (
-    <section id="mehandi-classes" className={`py-12 lg:py-20 ${previewOnly ? 'bg-white' : 'bg-[#faf7f2]'} border-b border-[#c5a059]/15`}>
+    <section id="mehandi-classes" className={`${previewOnly ? 'py-12 lg:py-20 bg-white' : 'pt-0 pb-12 lg:pb-20 bg-[#faf7f2]'} border-b border-[#c5a059]/15`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* If previewOnly (Homepage Preview), show the 35-day course overview directly at top */}

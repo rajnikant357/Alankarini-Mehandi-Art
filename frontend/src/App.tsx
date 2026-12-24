@@ -507,8 +507,6 @@ export default function App({ initialView }: { initialView?: string } = {}) {
         {/* VIEW: CLASSES & FEES ACADEMY */}
         {currentView === 'classes' && (
           <div className="animate-fade-in">
-            {/* Jan Batch Announcement Bar above Classes Header */}
-            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} showViewDetails={false} compactOnMobile={true} />
             <MehandiClassesSection profile={profile} setView={setView} previewOnly={false} />
             <WorkshopAnnouncementBanner profile={profile} setView={setView} variant={2} showViewDetails={false} />
             <HomeServiceSection profile={profile} setView={setView} />
