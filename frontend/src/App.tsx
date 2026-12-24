@@ -23,9 +23,9 @@ import { MehandiClassesSection } from './components/MehandiClassesSection';
 import { HomeServiceSection } from './components/HomeServiceSection';
 import { FaqSection } from './components/FaqSection';
 import { WorkshopAnnouncementBanner } from './components/WorkshopAnnouncementBanner';
-import { DecemberBatchAnnouncementBanner } from './components/DecemberBatchAnnouncementBanner';
+import { JanuaryBatchAnnouncementBanner } from './components/JanuaryBatchAnnouncementBanner';
 import { WorkshopPopupModal } from './components/WorkshopPopupModal';
-import { DecemberBatchHomeSection } from './components/DecemberBatchHomeSection';
+import { JanuaryBatchHomeSection } from './components/JanuaryBatchHomeSection';
 
 import { ContactForm } from './components/ContactForm';
 import { ArticlePage } from './components/ArticlePage';
@@ -134,13 +134,13 @@ export default function App({ initialView }: { initialView?: string } = {}) {
     applyRouteMetadata(currentView);
   }, [currentView]);
 
-  // Workshop announcement popup card (appears 5 seconds after coming to the website)
+  // January batch announcement popup card (appears 5 seconds after coming to the website)
   const [isWorkshopPopupOpen, setIsWorkshopPopupOpen] = useState(false);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
     try {
-      if (sessionStorage.getItem('alankarini_workshop_popup_dismissed') === 'true') {
+      if (sessionStorage.getItem('alankarini_january_batch_popup_dismissed') === 'true') {
         return;
       }
     } catch {
@@ -158,7 +158,7 @@ export default function App({ initialView }: { initialView?: string } = {}) {
     setIsWorkshopPopupOpen(false);
     try {
       if (typeof window !== 'undefined') {
-        sessionStorage.setItem('alankarini_workshop_popup_dismissed', 'true');
+        sessionStorage.setItem('alankarini_january_batch_popup_dismissed', 'true');
       }
     } catch {
       // Ignore if sessionStorage is not accessible
@@ -206,8 +206,8 @@ export default function App({ initialView }: { initialView?: string } = {}) {
           {/* VIEW 1: HOME PANEL */}
         {currentView === 'home' && (
           <div className="animate-fade-in">
-            {/* Workshop Announcement Bar above Hero Section (Compact on mobile) */}
-            <WorkshopAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
+            {/* January Batch Announcement Bar above Hero Section (Compact on mobile) */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
 
             {/* Hero Section */}
             <Hero profile={profile} setView={setView} />
@@ -285,8 +285,8 @@ export default function App({ initialView }: { initialView?: string } = {}) {
             {/* Featured Services Preview Section (Popular Mehndi Services) */}
             <FeaturedServices services={services} profile={profile} setView={setView} previewOnly={true} />
 
-            {/* December 2026 Batch Announcement (Minimal Section) */}
-            <DecemberBatchHomeSection profile={profile} setView={setView} />
+            {/* January 2027 Batch Announcement (Minimal Section) */}
+            <JanuaryBatchHomeSection profile={profile} setView={setView} />
 
             {/* Gallery Preview Grid (Gallery Masterpieces) */}
             <GallerySection gallery={gallery} profile={profile} setView={setView} previewOnly={true} />
@@ -297,8 +297,8 @@ export default function App({ initialView }: { initialView?: string } = {}) {
             {/* Doorstep Mehndi Home Service in Varanasi / Banaras (Best Mehandi Artist Home Service in Varanasi) */}
             <HomeServiceSection profile={profile} setView={setView} />
 
-            {/* December Batch Announcement Bar (Under Doorstep Service) */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
+            {/* January Batch Announcement Bar (Under Doorstep Service) */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
 
             {/* Online & Offline Mehandi Classes Preview Section (Class Info) */}
             <MehandiClassesSection profile={profile} setView={setView} previewOnly={true} />
@@ -464,8 +464,8 @@ export default function App({ initialView }: { initialView?: string } = {}) {
               </div>
             </section>
 
-            {/* December Batch Announcement Bar (Under Authentic Varanasi Henna Heritage) */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={3} />
+            {/* January Batch Announcement Bar (Under Authentic Varanasi Henna Heritage) */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={3} />
 
             {/* SEO FAQ Section */}
             <FaqSection profile={profile} />
@@ -507,13 +507,13 @@ export default function App({ initialView }: { initialView?: string } = {}) {
         {/* VIEW: CLASSES & FEES ACADEMY */}
         {currentView === 'classes' && (
           <div className="animate-fade-in">
-            {/* Dec Batch Announcement Bar above Classes Header */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} showViewDetails={false} compactOnMobile={true} />
+            {/* Jan Batch Announcement Bar above Classes Header */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} showViewDetails={false} compactOnMobile={true} />
             <MehandiClassesSection profile={profile} setView={setView} previewOnly={false} />
             <WorkshopAnnouncementBanner profile={profile} setView={setView} variant={2} showViewDetails={false} />
             <HomeServiceSection profile={profile} setView={setView} />
             <FaqSection profile={profile} />
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} showViewDetails={false} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} showViewDetails={false} />
           </div>
         )}
 
@@ -523,17 +523,17 @@ export default function App({ initialView }: { initialView?: string } = {}) {
             {/* Workshop Announcement Bar above Guide Header */}
             <WorkshopAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
             <ArticlePage profile={profile} setView={setView} />
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={3} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={3} />
           </div>
         )}
 
         {/* VIEW 2: PORTFOLIO GALLERY */}
         {currentView === 'gallery' && (
           <div className="animate-fade-in">
-            {/* Dec Batch Announcement Bar above Gallery (Swapped) */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
+            {/* Jan Batch Announcement Bar above Gallery */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
             <GallerySection gallery={gallery} profile={profile} setView={setView} previewOnly={false} />
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
           </div>
         )}
 
@@ -543,7 +543,7 @@ export default function App({ initialView }: { initialView?: string } = {}) {
             {/* Workshop Announcement Bar above Services */}
             <WorkshopAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
             <FeaturedServices services={services} profile={profile} setView={setView} previewOnly={false} />
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
             <HomeServiceSection profile={profile} setView={setView} />
 
             {/* SEO Authority Overview Narrative (Bottom of Services Page Before FAQs) */}
@@ -567,7 +567,7 @@ export default function App({ initialView }: { initialView?: string } = {}) {
             </section>
 
             <FaqSection profile={profile} />
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
           </div>
         )}
 
@@ -687,8 +687,8 @@ export default function App({ initialView }: { initialView?: string } = {}) {
               </div>
             </section>
 
-            {/* December Batch Announcement Bar (Between About Sandhya and Story/Mission) */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
+            {/* January Batch Announcement Bar (Between About Sandhya and Story/Mission) */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
 
             {/* About Us Business Section (BOTTOM) */}
             <section className="py-14 lg:py-20 bg-white">
@@ -719,28 +719,28 @@ export default function App({ initialView }: { initialView?: string } = {}) {
               </div>
             </section>
 
-            {/* December Batch Announcement Bar (Bottom of About Page) */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
+            {/* January Batch Announcement Bar (Bottom of About Page) */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
           </div>
         )}
 
         {/* VIEW 5: CONTACT & BOOKING FORM */}
         {currentView === 'contact' && (
           <div className="animate-fade-in">
-            {/* Dec Batch Announcement Bar above Contact (Swapped) */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
+            {/* Jan Batch Announcement Bar above Contact */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
             <ContactForm profile={profile} setView={setView} />
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
           </div>
         )}
 
         {/* VIEW: BLOG LISTING */}
         {currentView === 'blog' && (
           <div className="animate-fade-in">
-            {/* Dec Batch Announcement Bar above Blog (Swapped) */}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
+            {/* Jan Batch Announcement Bar above Blog */}
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} compactOnMobile={true} />
             <BlogListingPage setView={setView} />
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
           </div>
         )}
 
@@ -760,7 +760,7 @@ export default function App({ initialView }: { initialView?: string } = {}) {
                 <BlogListingPage setView={setView} />
               );
             })()}
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={2} />
           </div>
         )}
 
@@ -896,7 +896,7 @@ export default function App({ initialView }: { initialView?: string } = {}) {
       {/* Floating Call & WhatsApp Action Buttons for Mobile */}
       <MobileFloatingActions profile={profile} currentView={currentView} />
 
-      {/* Workshop Announcement Popup Modal (appears 5s after visiting website) */}
+      {/* January Batch Announcement Popup Modal (appears 5s after visiting website) */}
       <WorkshopPopupModal
         isOpen={isWorkshopPopupOpen}
         onClose={handleCloseWorkshopPopup}

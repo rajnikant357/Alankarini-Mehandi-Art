@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { ProfileInfo } from '../types';
 import { WhatsAppIcon } from './WhatsAppIcon';
-import { DecemberBatchDetailedSection } from './DecemberBatchDetailedSection';
+import { JanuaryBatchDetailedSection } from './JanuaryBatchDetailedSection';
 import { BasicToAdvanceDetailedSection } from './BasicToAdvanceDetailedSection';
 
 interface MehandiClassesSectionProps {
@@ -335,10 +335,10 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
   );
 
   {/* ========================================================================= */}
-  {/* HERO SECTION: 15-DAY ADVANCE MEHANDI WORKSHOP ANNOUNCEMENT POSTER & DETAILS */}
+  {/* 15-DAY ADVANCE MEHANDI WORKSHOP ANNOUNCEMENT POSTER & DETAILS             */}
   {/* ========================================================================= */}
   const renderWorkshopHero = () => (
-    <div className="mb-16 bg-gradient-to-br from-[#2a0407] via-[#5d0e0e] to-[#2a0407] text-[#faf3df] rounded-3xl p-6 sm:p-8 lg:p-12 border-2 border-[#c5a059]/50 shadow-2xl relative overflow-hidden">
+    <div id="workshop-section" className="mb-16 scroll-mt-24 bg-gradient-to-br from-[#2a0407] via-[#5d0e0e] to-[#2a0407] text-[#faf3df] rounded-3xl p-6 sm:p-8 lg:p-12 border-2 border-[#c5a059]/50 shadow-2xl relative overflow-hidden">
       {/* Ambient Gold Glows */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-[#c5a059]/15 rounded-full filter blur-3xl pointer-events-none"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-red-600/10 rounded-full filter blur-3xl pointer-events-none"></div>
@@ -376,10 +376,10 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
             <span>🎉 Special Masterclass Announcement • Limited Seats</span>
           </div>
 
-          {/* Hero Title */}
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-black text-[#faf3df] leading-tight">
+          {/* Workshop Title */}
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-black text-[#faf3df] leading-tight">
             15-Day Advance Mehandi Workshop
-          </h1>
+          </h2>
           <p className="text-sm sm:text-base text-[#c5a059] font-serif font-semibold mt-1.5">
             By Certified Master Artist Sandhya Chauhan • Studio &amp; Live Interactive Online
           </p>
@@ -556,67 +556,67 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
           </div>
         </div>
 
-        {/* Course 2: 40-Day Basic to Bridal Course */}
+        {/* Course 2: 45-Day Full Bridal Mehendi Course (Jan 25 Batch) */}
         <div className="bg-gradient-to-br from-[#fdfbf7] to-white rounded-3xl p-6 sm:p-7 border-2 border-[#c5a059]/40 shadow-md hover:shadow-xl transition-all flex flex-col justify-between relative overflow-hidden">
           <div>
             <div className="flex items-center justify-between gap-2 mb-3">
               <span className="text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full font-sans">
-                Professional Program
+                Jan 25 Offline Batch
               </span>
               <span className="inline-flex items-center gap-1 text-xs font-bold text-gray-600 font-sans">
                 <Clock size={13} className="text-[#c5a059]" />
-                <span>40 Days</span>
+                <span>45 Days</span>
               </span>
             </div>
 
             <h4 className="font-serif font-bold text-xl sm:text-2xl text-[#5d0e0e] mb-1">
-              Basic to Bridal Course
+              Full Bridal Mehendi Course
             </h4>
             <p className="text-xs text-gray-600 font-sans mb-4 min-h-[36px] leading-relaxed">
-              Complete beginner foundation to royal hand-to-elbow bridal layouts, mixology, kit &amp; certificate.
+              Starts 25 Jan • 12 PM • Offline studio training with real hand bridal demo, FREE henna kit &amp; certificate.
             </p>
 
             <div className="flex items-baseline gap-2 mb-4 pb-3 border-b border-gray-100">
               <span className="text-3xl font-price font-extrabold text-[#5d0e0e] tracking-tight">
-                ₹4,500
+                ₹5,000
               </span>
               <span className="text-xs text-gray-400 line-through font-price font-medium">
-                ₹8,000
+                ₹9,000
               </span>
               <span className="text-[10px] font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded font-sans">
-                Save ₹3,500
+                Save ₹4,000
               </span>
             </div>
 
             <ul className="space-y-2 mb-6 text-xs text-gray-700 font-sans">
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
-                <span>Basic strokes, florals, mandalas, jaali &amp; peacocks</span>
+                <span>Basic elements, mixology, checks, peacock &amp; lotus</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
-                <span>Full hand-to-elbow bridal &amp; feet compositions</span>
+                <span>Face proportions, bride-groom, Ganesh ji &amp; baby shower</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
-                <span>100% natural Rajasthani henna paste mixology</span>
+                <span>Full hand design &amp; real hand bridal demo</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={14} className="text-[#875914] shrink-0 mt-0.5" />
-                <span>Take-Home Mehndi Starter Kit &amp; Certificate</span>
+                <span>FREE Henna Kit &amp; Certificate Included</span>
               </li>
             </ul>
           </div>
 
           <div className="pt-3 border-t border-gray-100 space-y-2">
             <a
-              href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent('Hello Sandhya, I saw the Basic to Bridal Mehndi Course (40 Days) on your Classes page. I want to Book My Seat at ₹4,500 (Regular ₹8,000). Please reserve my seat.')}`}
+              href={`https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent('Hello Sandhya, I saw the January Batch Full Bridal Mehendi Course (45 Days Offline, starting 25 January at 12 PM) on your Classes page. I want to Register at ₹5,000 (Actual Fees ₹9,000). Please reserve my seat.')}`}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#5d0e0e] hover:bg-[#801414] text-[#faf3df] text-xs font-bold uppercase tracking-wider transition-colors shadow-md"
             >
               <WhatsAppIcon size={14} />
-              <span>Enroll @ <span className="font-price font-extrabold">₹4,500</span></span>
+              <span>Enroll @ <span className="font-price font-extrabold">₹5,000</span></span>
             </a>
           </div>
         </div>
@@ -896,13 +896,13 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
         {/* If previewOnly (Homepage Preview), show the 35-day course overview directly at top */}
         {previewOnly && render35DayCourseOverview(false)}
 
-        {/* If dedicated classes page (!previewOnly), show the 15-Day Workshop Hero Section at the top */}
+        {/* If dedicated classes page (!previewOnly), show the January Batch section at the top */}
         {!previewOnly && (
           <>
-            {/* 15-DAY ADVANCE MEHANDI WORKSHOP HERO */}
-            {renderWorkshopHero()}
+            {/* JANUARY 2027 BATCH - FULL BRIDAL MEHENDI COURSE (AT TOP) */}
+            <JanuaryBatchDetailedSection profile={profile} />
 
-            {/* PREMIER ACADEMY COURSES OVERVIEW: 15-DAY WORKSHOP, BASIC TO BRIDAL, BASIC TO ADVANCE */}
+            {/* PREMIER ACADEMY COURSES OVERVIEW: 15-DAY WORKSHOP, FULL BRIDAL (JAN BATCH), BASIC TO ADVANCE */}
             {renderPremierCoursesOverview()}
 
             {/* Transparent Pricing Packages Section */}
@@ -1048,8 +1048,8 @@ export function MehandiClassesSection({ profile, setView, previewOnly = false }:
             {/* 45-Day Basic to Advance Mehndi Course (All-in-One: Foundation + Royal Bridal + Advance Workshop Figures) */}
             <BasicToAdvanceDetailedSection profile={profile} />
 
-            {/* December 2026 Batch - Basic to Bridal Course (Fully Detailed Section under Course Fee Structure & Inclusions) */}
-            <DecemberBatchDetailedSection profile={profile} />
+            {/* 15-DAY ADVANCE MEHANDI WORKSHOP (Moved down below January Batch & flagship courses) */}
+            {renderWorkshopHero()}
 
             {/* Detailed 35-Day Syllabus (Shown in full detail) */}
             <div className="mb-16 bg-white p-6 sm:p-10 rounded-3xl border border-[#c5a059]/20 shadow-md">

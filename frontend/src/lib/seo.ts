@@ -189,8 +189,8 @@ export const COURSES_SCHEMA = [
   {
     '@context': 'https://schema.org',
     '@type': 'Course',
-    name: 'Basic to Bridal Mehndi Course (40-Day Professional Program)',
-    description: 'Comprehensive 40-day basic to bridal mehndi course covering foundational strokes, florals, mandalas, jaali, full hand and feet bridal layouts, mixology, starter kit, and official certificate. Special fee: ₹4,500 (Regular ₹8,000).',
+    name: 'Full Bridal Mehendi Course (45-Day Offline Program - January 2027 Batch)',
+    description: 'Comprehensive 45-day offline full bridal mehendi course starting 25 January 2027 at 12 PM in Nawabganj, Durgakund, Varanasi. Covers basic elements, mixology, flower & lotus, borders, checks, parrot & swan, peacock variations, startup design, wedding symbols, full hand design, face proportions, side & 3/4 face bride-groom, Ganesh ji, baby shower figure, and real hand bridal demo. Includes FREE henna kit and certificate. Offer price: ₹5,000 (Actual fees ₹9,000). Limited to 20 seats.',
     provider: {
       '@type': 'Organization',
       name: 'Alankarini Mehandi Art',
@@ -200,17 +200,18 @@ export const COURSES_SCHEMA = [
     offers: [
       {
         '@type': 'Offer',
-        name: 'Basic to Bridal Mehndi Course',
-        price: '4500',
+        name: 'Full Bridal Mehendi Course (January 2027 Batch)',
+        price: '5000',
         priceCurrency: 'INR',
-        category: 'Professional Bridal Mehndi Course',
+        category: 'Offline Full Bridal Mehendi Course',
       },
     ],
     hasCourseInstance: {
       '@type': 'CourseInstance',
-      courseMode: 'Blended',
-      location: 'Durgakund, Varanasi, Uttar Pradesh 221005',
-      courseWorkload: 'P40D',
+      courseMode: 'Onsite',
+      startDate: '2027-01-25',
+      location: 'Nawabganj, Durgakund, Varanasi, Uttar Pradesh 221005',
+      courseWorkload: 'P45D',
     },
   },
   {

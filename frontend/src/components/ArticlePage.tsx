@@ -21,7 +21,7 @@ import {
 import { ProfileInfo } from '../types';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { WorkshopAnnouncementBanner } from './WorkshopAnnouncementBanner';
-import { DecemberBatchAnnouncementBanner } from './DecemberBatchAnnouncementBanner';
+import { JanuaryBatchAnnouncementBanner } from './JanuaryBatchAnnouncementBanner';
 
 interface ArticlePageProps {
   profile: ProfileInfo;
@@ -452,9 +452,9 @@ export function ArticlePage({ profile, setView }: ArticlePageProps) {
           </div>
         </section>
 
-        {/* Inbetween Announcement: December Batch 40-Day Basic to Bridal */}
+        {/* Inbetween Announcement: January Batch 45-Day Full Bridal Mehendi Course */}
         <div className="mb-10">
-          <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
+          <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
         </div>
 
         {/* SECTION 5: Practice Tools & Stencils vs Freehand */}

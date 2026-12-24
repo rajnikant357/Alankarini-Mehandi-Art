@@ -35,9 +35,16 @@ export function WorkshopAnnouncementBanner({
   const handleViewDetails = () => {
     if (setView) {
       setView('classes');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      setTimeout(() => {
+        const el = document.getElementById('workshop-section');
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth' });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }, 100);
     } else {
-      window.location.href = '/classes';
+      window.location.href = '/classes#workshop-section';
     }
   };
 

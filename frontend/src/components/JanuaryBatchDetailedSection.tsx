@@ -5,64 +5,74 @@ import {
   Sparkles, 
   Phone, 
   CheckCircle2, 
-  BookOpen, 
   Package, 
   Palette, 
   MapPin, 
   HeartHandshake, 
   Flame,
-  Check
+  Clock
 } from 'lucide-react';
 import { ProfileInfo } from '../types';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
-interface DecemberBatchDetailedSectionProps {
+interface JanuaryBatchDetailedSectionProps {
   profile: ProfileInfo;
 }
 
-export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedSectionProps) {
+export function JanuaryBatchDetailedSection({ profile }: JanuaryBatchDetailedSectionProps) {
   const cleanPhone = profile.phone.replace(/[^0-9+]/g, '');
   const cleanWhatsapp = profile.whatsapp.replace(/[^0-9+]/g, '');
 
   const whatsappMessage = encodeURIComponent(
-    'Hello Sandhya, I saw the December Batch Basic to Bridal Mehndi Course (40 Days) on your Classes page. I want to Book My Seat at the offer fee of ₹4,500 (Regular ₹8,000). Please confirm seat availability and enrollment steps.'
+    'Hello Sandhya, I saw the January Batch Full Bridal Mehendi Course (45 Days Offline, starting 25 January at 12 PM) on your Classes page. I want to Book My Seat at the offer price of ₹5,000 (Actual Fees ₹9,000). Please confirm seat availability and enrollment steps.'
   );
 
-  const whatYouWillLearn = [
-    'Basic Mehndi Strokes & Patterns',
-    'Floral, Leaf, Peacock & Arabic Designs',
-    'Bridal Mehndi (Full Hand & Feet)',
-    'Figure & Portrait Work (Optional Advanced)',
-    'Modern & Traditional Styles',
-    'Tips & Tricks for Professional Work'
+  const syllabusHighlightsLeft = [
+    'Basic Element',
+    'Mixology',
+    'Flower & Lotus',
+    'Basic Border',
+    'Advance Border',
+    'Basic Check',
+    'Advance Checks',
+    'Parrot & Swan',
+    'Peacock Variations'
   ];
 
-  const mixologyTopics = [
-    '100% Natural Ingredients & Sojat Henna',
-    'Best Colour Chemistry & Long-Stain Tips',
-    'Different Consistency for Outlines & Shading',
-    'Tips for Long-Lasting Deep Maroon Results'
+  const syllabusHighlightsRight = [
+    'Startup Design',
+    'Wedding Symbols',
+    'Hand Design – Full',
+    'All Face Proportion',
+    'Side Face Bride Groom',
+    '3/4 Face Bride Groom',
+    'Ganesh ji',
+    'Baby Shower Figure',
+    'Real Hand Demo Bridal'
   ];
 
-  const kitInclusions = [
-    'Premium Cellophane Mehndi Cones',
-    'Laminated Reusable Practice Sheets',
-    'Comprehensive Design Book & Lecture Notes',
-    'Essential Tools (Scissor, Tape, Oil Bottles)',
-    'Dedicated After-Course Mentorship Support'
+  const freeHennaKitItems = [
+    'Henna Powder – 100g',
+    'Henna Oil – 50ml',
+    'Transparent Sheet – 50',
+    'Pin – 0.29mm',
+    'Piping Bag – 5',
+    'Tape – 1',
+    'Stocking – 1',
+    'Rubber Band'
   ];
 
   const whyJoinPoints = [
-    { title: 'Expert Guidance', desc: 'Direct 1-on-1 hand corrections by master artist Sandhya' },
-    { title: 'Live Practice', desc: 'Hands-on practice directly on live models & acrylic boards' },
-    { title: 'Doubt Support', desc: 'Instant feedback & daily personalized task evaluations' },
-    { title: 'Certificate Provided', desc: 'Official signed Course Completion Certificate' },
-    { title: 'Lifetime Support', desc: 'Continuous access to community & guidance after graduation' },
-    { title: 'Start Your Business', desc: 'Complete client acquisition, pricing & bridal marketing roadmap' }
+    { title: 'Offline Studio Training', desc: 'Hands-on in-person guidance at Nawabganj, Durgakund, Varanasi' },
+    { title: 'Small Batch (20 Seats)', desc: 'Personal attention & direct hand corrections by founder Sandhya' },
+    { title: 'Real Hand Bridal Demo', desc: 'Live practical demonstration for real wedding client work' },
+    { title: 'FREE Henna Kit Included', desc: 'Complete starter supplies provided at zero extra cost' },
+    { title: 'Certificate Provided', desc: 'Official signed Certificate of Appreciation upon completion' },
+    { title: '45 Days Full Syllabus', desc: 'From basic elements to bridal portraits, Ganesh ji & baby shower figures' }
   ];
 
   return (
-    <section id="december-batch" className="mb-16 scroll-mt-24 select-none">
+    <section id="january-batch" className="mb-16 scroll-mt-24 select-none">
       <div className="bg-gradient-to-br from-[#2a0407] via-[#4d0c10] to-[#2a0407] text-[#faf3df] rounded-3xl p-6 sm:p-8 lg:p-12 border-2 border-[#c5a059]/60 shadow-2xl relative overflow-hidden">
         
         {/* Ambient Gold Glows */}
@@ -74,31 +84,31 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#c5a059]/25 text-[#faf3df] text-xs font-bold tracking-widest uppercase mb-3 border border-[#c5a059]/40 font-sans">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
             <Sparkles size={14} className="text-[#c5a059]" />
-            <span>Registration Open • Special December 2026 Batch</span>
+            <span>Offline Class • January 2027 Batch Open</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-black text-[#faf3df] leading-tight">
-            Basic to Bridal Mehndi Course
-          </h2>
-          <p className="text-base sm:text-lg text-[#c5a059] font-serif font-semibold mt-1">
-            40 Days Comprehensive Professional Artistry Program
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-black text-[#faf3df] leading-tight">
+            Full Bridal Mehendi Course
+          </h1>
+          <p className="text-base sm:text-lg text-[#c5a059] font-serif font-semibold mt-1.5">
+            45 Days Offline Program • Starts 25 January 2027 • Time: 12 PM
           </p>
 
           <p className="mt-3 text-xs sm:text-sm text-[#efe1b4] font-sans leading-relaxed max-w-2xl mx-auto">
-            Learn • Create • Grow with Alankarini Mehandi Art. Master foundational strokes to intricate royal bridal figures, chemical-free henna paste mixology, and start your successful mehndi career with artist Sandhya.
+            By <strong>Sandhya</strong> (Founder &amp; Trainer – Alankarini Mehendi Art). Master everything from basic elements, mixology, checks &amp; peacocks to full bridal hand designs, bride-groom face proportions, Ganesh ji, baby shower figures, and live real-hand bridal demos.
           </p>
         </div>
 
-        {/* Main Grid: Poster Image (Left) + Details & Modules (Right) */}
+        {/* Main Grid: Poster Image (Left) + Details & Offer (Right) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start relative z-10 mb-10">
           
-          {/* Left Column: Full Poster dec_batch.jpeg */}
+          {/* Left Column: Full Poster 25 jan.png */}
           <div className="lg:col-span-5 flex flex-col items-center">
             <div className="relative max-w-md w-full rounded-2xl overflow-hidden shadow-2xl border-4 border-[#c5a059]/70 group bg-[#1f0305]">
               {/* Badge Overlays */}
               <div className="absolute top-3 left-3 z-20 flex items-center gap-1.5 px-3 py-1 rounded-full bg-red-600/95 text-white text-[10px] font-bold uppercase tracking-wider shadow-md border border-white/40">
                 <Flame size={12} className="text-amber-300" />
-                <span>Starts 3rd Dec 2026</span>
+                <span>Starts 25 Jan 2027</span>
               </div>
 
               <div className="absolute top-3 right-3 z-20 flex items-center gap-1 px-3 py-1 rounded-full bg-emerald-700/95 text-white text-[10px] font-bold uppercase tracking-wider shadow-md border border-white/40">
@@ -107,11 +117,11 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
               </div>
 
               <img
-                src="/dec_batch.jpeg"
-                alt="Basic to Bridal Mehndi Course - December Batch Announcement Poster"
-                width={800}
-                height={1200}
-                loading="lazy"
+                src="/25 jan.png"
+                alt="Full Bridal Mehendi Course - January 25 Batch Announcement Poster by Alankarini Mehandi Art"
+                width={1024}
+                height={1365}
+                loading="eager"
                 decoding="async"
                 className="w-full h-auto object-cover group-hover:scale-102 transition-transform duration-500"
               />
@@ -119,11 +129,11 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
 
             {/* Poster Caption */}
             <p className="mt-3 text-[11px] text-[#efe1b4] font-sans font-medium text-center">
-              📸 Official Batch Poster • 40 Days Practical Training &amp; Full Henna Kit
+              📸 Official January Batch Poster • 45 Days Offline Class, FREE Henna Kit &amp; Certificate
             </p>
           </div>
 
-          {/* Right Column: Key Details, Fee Offer & Benefits */}
+          {/* Right Column: Key Schedule, Fee Offer & Benefits */}
           <div className="lg:col-span-7 flex flex-col gap-6">
             
             {/* Pricing Offer Banner */}
@@ -131,51 +141,84 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-widest text-[#c5a059]">
-                    🎁 Special Early Bird Enrollment Offer
+                    🎁 Limited Batch Offer Price
                   </span>
-                  <div className="flex items-baseline gap-3 mt-1">
+                  <div className="flex flex-wrap items-baseline gap-3 mt-1">
                     <span className="text-3xl sm:text-4xl font-price font-extrabold text-white tracking-tight">
-                      ₹4,500
+                      ₹5,000
                     </span>
                     <span className="text-sm sm:text-base text-gray-400 line-through font-price font-medium">
-                      ₹8,000
+                      ₹9,000
                     </span>
                     <span className="bg-emerald-600 text-white text-xs font-price font-bold uppercase px-2.5 py-0.5 rounded-full border border-emerald-400">
-                      Save ₹3,500 (44% OFF)
+                      Save ₹4,000 (44% OFF)
                     </span>
                   </div>
                   <p className="text-xs text-[#efe1b4] font-sans mt-1.5">
-                    Includes Complete 40-Day Classes + Take-Home Mehndi Kit + Official Certificate
+                    Includes 45-Day Offline Classes + FREE Henna Kit + Certificate of Appreciation
                   </p>
                 </div>
 
                 <div className="text-left sm:text-right shrink-0">
                   <span className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-300 bg-amber-950/60 border border-amber-500/40 px-3 py-1.5 rounded-xl">
                     <Users size={14} className="text-amber-400" />
-                    <span>Limited to 20 Seats</span>
+                    <span>Seats Limited to 20 Only</span>
                   </span>
                 </div>
               </div>
             </div>
 
-            {/* 3 Key Badges */}
+            {/* 3 Schedule Highlight Boxes (Matching Poster) */}
             <div className="grid grid-cols-3 gap-2.5 sm:gap-3 text-center">
-              <div className="p-3 rounded-xl bg-white/5 border border-[#c5a059]/30">
-                <span className="block font-serif font-bold text-xs sm:text-sm text-[#faf3df]">Professional</span>
-                <span className="text-[10px] text-[#c5a059]">Training Quality</span>
+              <div className="p-3 sm:p-4 rounded-xl bg-white/10 border border-[#c5a059]/35">
+                <Calendar size={18} className="text-[#c5a059] mx-auto mb-1" />
+                <span className="text-[10px] text-[#efe1b4] uppercase tracking-wider block">Starting Date</span>
+                <span className="block font-serif font-bold text-xs sm:text-base text-[#faf3df]">25 January</span>
               </div>
-              <div className="p-3 rounded-xl bg-white/5 border border-[#c5a059]/30">
-                <span className="block font-serif font-bold text-xs sm:text-sm text-[#faf3df]">Small Batch</span>
-                <span className="text-[10px] text-[#c5a059]">Personal Attention</span>
+              <div className="p-3 sm:p-4 rounded-xl bg-white/10 border border-[#c5a059]/35">
+                <Clock size={18} className="text-[#c5a059] mx-auto mb-1" />
+                <span className="text-[10px] text-[#efe1b4] uppercase tracking-wider block">Time</span>
+                <span className="block font-serif font-bold text-xs sm:text-base text-[#faf3df]">12 PM</span>
               </div>
-              <div className="p-3 rounded-xl bg-white/5 border border-[#c5a059]/30">
-                <span className="block font-serif font-bold text-xs sm:text-sm text-[#faf3df]">Learn &amp; Grow</span>
-                <span className="text-[10px] text-[#c5a059]">Career Mentorship</span>
+              <div className="p-3 sm:p-4 rounded-xl bg-white/10 border border-[#c5a059]/35">
+                <Award size={18} className="text-[#c5a059] mx-auto mb-1" />
+                <span className="text-[10px] text-[#efe1b4] uppercase tracking-wider block">Duration</span>
+                <span className="block font-serif font-bold text-xs sm:text-base text-[#faf3df]">45 Days</span>
+              </div>
+            </div>
+
+            {/* Syllabus Highlights Quick Box (Directly Matching Poster) */}
+            <div className="bg-white/5 border border-[#c5a059]/30 rounded-2xl p-5 backdrop-blur-xs">
+              <div className="flex items-center gap-2.5 mb-3">
+                <div className="p-2 bg-[#c5a059]/25 text-[#c5a059] rounded-xl border border-[#c5a059]/40">
+                  <Palette size={18} />
+                </div>
+                <h2 className="font-serif font-bold text-lg text-[#faf3df]">
+                  Syllabus Highlights (18 Core Topics)
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm text-[#efe1b4] font-sans">
+                <ul className="space-y-1.5">
+                  {syllabusHighlightsLeft.map((item, idx) => (
+                    <li key={idx} className="flex items-start gap-2">
+                      <CheckCircle2 size={14} className="text-[#c5a059] shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <ul className="space-y-1.5">
+                  {syllabusHighlightsRight.map((item, idx) => (
+                    <li key={idx} className="flex items-start gap-2">
+                      <CheckCircle2 size={14} className="text-[#c5a059] shrink-0 mt-0.5" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
 
             {/* CTA Buttons Row */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
               <a
                 href={`https://wa.me/${cleanWhatsapp}?text=${whatsappMessage}`}
                 target="_blank"
@@ -184,7 +227,7 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
               >
                 <span className="w-2 h-2 rounded-full bg-white animate-ping"></span>
                 <WhatsAppIcon size={18} />
-                <span>Book Your Seat Now (<span className="font-price font-extrabold">₹4,500</span>)</span>
+                <span>Register Now (<span className="font-price font-extrabold">₹5,000</span> Only)</span>
               </a>
 
               <a
@@ -200,66 +243,27 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
           </div>
         </div>
 
-        {/* Detailed 4-Cards Grid: Syllabus, Mixology, Kit Included, Why Join */}
+        {/* Bottom 2-Cards Grid: FREE Henna Kit & Why Join / Certificate */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
           
-          {/* Card 1: What You Will Learn? */}
+          {/* Card 1: FREE Henna Kit */}
           <div className="bg-white/5 border border-[#c5a059]/30 rounded-2xl p-5 sm:p-6 backdrop-blur-xs flex flex-col justify-between">
             <div>
-              <div className="flex items-center gap-2.5 mb-3">
-                <div className="p-2 bg-[#c5a059]/25 text-[#c5a059] rounded-xl border border-[#c5a059]/40">
-                  <Palette size={18} />
+              <div className="flex items-center justify-between gap-2 mb-3">
+                <div className="flex items-center gap-2.5">
+                  <div className="p-2 bg-[#c5a059]/25 text-[#c5a059] rounded-xl border border-[#c5a059]/40">
+                    <Package size={18} />
+                  </div>
+                  <h3 className="font-serif font-bold text-lg text-[#faf3df]">
+                    FREE Henna Kit Included
+                  </h3>
                 </div>
-                <h4 className="font-serif font-bold text-lg text-[#faf3df]">
-                  What You Will Learn?
-                </h4>
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-600/90 text-white border border-emerald-400/60">
+                  100% Free
+                </span>
               </div>
-              <ul className="space-y-2 text-xs sm:text-sm text-[#efe1b4] font-sans">
-                {whatYouWillLearn.map((item, idx) => (
-                  <li key={idx} className="flex items-start gap-2">
-                    <CheckCircle2 size={15} className="text-[#c5a059] shrink-0 mt-0.5" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          {/* Card 2: Mixology - Mehndi Paste Making */}
-          <div className="bg-white/5 border border-[#c5a059]/30 rounded-2xl p-5 sm:p-6 backdrop-blur-xs flex flex-col justify-between">
-            <div>
-              <div className="flex items-center gap-2.5 mb-3">
-                <div className="p-2 bg-[#c5a059]/25 text-[#c5a059] rounded-xl border border-[#c5a059]/40">
-                  <Sparkles size={18} />
-                </div>
-                <h4 className="font-serif font-bold text-lg text-[#faf3df]">
-                  Mixology – Mehndi Paste Making
-                </h4>
-              </div>
-              <ul className="space-y-2 text-xs sm:text-sm text-[#efe1b4] font-sans">
-                {mixologyTopics.map((item, idx) => (
-                  <li key={idx} className="flex items-start gap-2">
-                    <CheckCircle2 size={15} className="text-[#c5a059] shrink-0 mt-0.5" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          {/* Card 3: Mehndi Kit Included */}
-          <div className="bg-white/5 border border-[#c5a059]/30 rounded-2xl p-5 sm:p-6 backdrop-blur-xs flex flex-col justify-between">
-            <div>
-              <div className="flex items-center gap-2.5 mb-3">
-                <div className="p-2 bg-[#c5a059]/25 text-[#c5a059] rounded-xl border border-[#c5a059]/40">
-                  <Package size={18} />
-                </div>
-                <h4 className="font-serif font-bold text-lg text-[#faf3df]">
-                  Mehndi Kit Included
-                </h4>
-              </div>
-              <ul className="space-y-2 text-xs sm:text-sm text-[#efe1b4] font-sans">
-                {kitInclusions.map((item, idx) => (
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-[#efe1b4] font-sans">
+                {freeHennaKitItems.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2">
                     <CheckCircle2 size={15} className="text-emerald-400 shrink-0 mt-0.5" />
                     <span>{item}</span>
@@ -267,18 +271,23 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
                 ))}
               </ul>
             </div>
+
+            <div className="mt-4 pt-3 border-t border-white/10 flex items-center gap-2.5 text-xs text-amber-200 font-semibold">
+              <Award size={16} className="text-[#c5a059] shrink-0" />
+              <span>Certificate Will Also Be Provided (Signed Certificate of Appreciation)</span>
+            </div>
           </div>
 
-          {/* Card 4: Why Join? */}
+          {/* Card 2: Why Join? */}
           <div className="bg-white/5 border border-[#c5a059]/30 rounded-2xl p-5 sm:p-6 backdrop-blur-xs flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-2.5 mb-3">
                 <div className="p-2 bg-[#c5a059]/25 text-[#c5a059] rounded-xl border border-[#c5a059]/40">
                   <HeartHandshake size={18} />
                 </div>
-                <h4 className="font-serif font-bold text-lg text-[#faf3df]">
+                <h3 className="font-serif font-bold text-lg text-[#faf3df]">
                   Why Join Alankarini Academy?
-                </h4>
+                </h3>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-[#efe1b4] font-sans">
                 {whyJoinPoints.map((item, idx) => (
@@ -298,15 +307,15 @@ export function DecemberBatchDetailedSection({ profile }: DecemberBatchDetailedS
           <div className="flex items-center gap-2.5 text-center sm:text-left">
             <MapPin size={18} className="text-[#c5a059] shrink-0" />
             <div>
-              <span className="font-bold text-[#faf3df] block">Studio Training Location:</span>
+              <span className="font-bold text-[#faf3df] block">Offline Class Location:</span>
               <span className="text-[#efe1b4] text-[11px]">
-                Nawabganj, Durgakund, Jawahar Nagar Colony, Bhelupur, Varanasi, Uttar Pradesh 221005
+                Nawabganj, Durgakund, Varanasi, Uttar Pradesh 221005
               </span>
             </div>
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            <span className="text-gray-300">Helpline:</span>
+            <span className="text-gray-300">Register Now:</span>
             <a 
               href={`tel:${cleanPhone}`} 
               className="font-bold text-[#faf3df] hover:text-[#c5a059] underline text-sm"

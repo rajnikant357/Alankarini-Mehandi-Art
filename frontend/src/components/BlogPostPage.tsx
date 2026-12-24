@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import { BlogArticle, BLOG_ARTICLES } from '../data/blogArticles';
 import { ProfileInfo } from '../types';
-import { DecemberBatchAnnouncementBanner } from './DecemberBatchAnnouncementBanner';
+import { JanuaryBatchAnnouncementBanner } from './JanuaryBatchAnnouncementBanner';
 
 interface BlogPostPageProps {
   article: BlogArticle;
@@ -211,9 +211,9 @@ export function BlogPostPage({ article, profile, setView }: BlogPostPageProps) {
             </section>
           ))}
 
-          {/* Inbetween Announcement: Dec Batch */}
+          {/* Inbetween Announcement: Jan Batch */}
           <div className="my-8">
-            <DecemberBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
+            <JanuaryBatchAnnouncementBanner profile={profile} setView={setView} variant={1} />
           </div>
 
           {/* Contextual Internal Links Section */}
